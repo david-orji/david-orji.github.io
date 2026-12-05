@@ -208,7 +208,7 @@ window.PORTFOLIO_PROJECTS = [
     client: 'Chow Rep',
     category: 'Brand Identity . Packaging & Print Design',
     role: 'Identity & Environmental Designer',
-    image: 'assets/images/chowrep1.jpg',
+    image: 'assets/images/chowrep1.webp',
     accent: '#8D775F',
     bgTone: '#EFECE6',
     summary:
