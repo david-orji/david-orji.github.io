@@ -64,7 +64,7 @@ window.PORTFOLIO_PROJECTS = [
     client: 'Jovra Nig.',
     category: 'Brand Identity',
     role: 'Brand Designer & Art Director',
-    image: 'assets/images/jovra.png',
+    image: 'assets/images/jovra.webp',
     accent: '#C48A47',
     bgTone: '#F4EFE8',
     summary:
@@ -112,7 +112,7 @@ window.PORTFOLIO_PROJECTS = [
     client: 'Trill',
     category: 'Brand Identity . Digital & Advertisement',
     role: 'Graphic Designer',
-    image: 'assets/images/trill.png',
+    image: 'assets/images/trill.webp',
     accent: '#8E8275',
     bgTone: '#EFECE7',
     summary:
@@ -160,7 +160,7 @@ window.PORTFOLIO_PROJECTS = [
     client: 'Trill ',
     category: 'Brand Identity . Digital & Advertisement',
     role: 'Brand & Packaging Designer',
-    image: 'assets/images/purity.png',
+    image: 'assets/images/purity.webp',
     accent: '#A94F35',
     bgTone: '#F2EBE7',
     summary:
