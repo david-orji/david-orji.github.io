@@ -304,7 +304,7 @@ window.PORTFOLIO_PROJECTS = [
     client: 'Federation of African University Sports',
     category: 'Brand Identity · Industrial Packaging',
     role: 'Brand Identity Designer',
-    image: 'assets/images/aether.jpg',
+    image: 'assets/images/fasu.webp',
     accent: '#6E7378',
     bgTone: '#ECEEEF',
     summary:
