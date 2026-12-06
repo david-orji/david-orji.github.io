@@ -1,7 +1,7 @@
 window.PORTFOLIO_PROFILE = {
   firstName: 'David',
   lastName: 'Orji',
-  portrait: 'assets/images/portraits.png',
+  portrait: 'assets/images/portraits.webp',
   role: 'Brand & Graphic Designer',
   tagline: 'Crafting enduring visual identities, tactile packaging, and editorial systems for culture-forward brands.',
   location: 'Kaduna, Nigeria',
