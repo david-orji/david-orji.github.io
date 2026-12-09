@@ -461,9 +461,13 @@ function buildCaseStudyMarkup(project) {
             </figure>
           </div>
 
-          <blockquote class="case-quote">
+          ${
+            project.quote
+              ? `<blockquote class="case-quote">
             <p class="case-quote__text">“${project.quote}”</p>
-          </blockquote>
+          </blockquote>`
+              : ''
+          }
 
           <figure class="case-figure">
             <div class="case-figure__frame case-figure__frame--wide">
