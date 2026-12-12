@@ -94,12 +94,22 @@ window.PORTFOLIO_PROJECTS = [
     },
     galleryNotes: [
       {
-        caption: '01 — Primary 100ml amber flacon with cotton label and blind-debossed framing.',
-        crop: 'center 35%',
+        image: 'assets/images/extras/jovra-1.jpg',
+        caption:
+          '01 — Front and back business card pairing showing the silver foil Jovra wordmark on textured brown stock alongside the sand-toned contact card for mobile nail tech Onome Vera Ben.',
+        crop: 'center center',
       },
       {
-        caption: '02 — Material study: sunlight caustics across raw travertine and uncoated stock.',
-        crop: 'center 72%',
+        image: 'assets/images/extras/jovra-2.jpg',
+        caption:
+          '02 — Macro studio close-up of the chocolate-brown textured card highlighting the raised silver metallic foil Jovra logotype under directional lighting.',
+        crop: 'center center',
+      },
+      {
+        image: 'assets/images/extras/jovra-3.jpg',
+        caption:
+          '03 — Primary dark espresso Jovra wordmark set on the brand’s warm sand background, balancing the dark studio card mockups.',
+        crop: 'center center',
       },
     ],
   },
@@ -142,12 +152,22 @@ window.PORTFOLIO_PROJECTS = [
     },
     galleryNotes: [
       {
-        caption: '01 — Blind-debossed oat linen cover paired with stoneware vessel study.',
-        crop: 'center 42%',
+        image: 'assets/images/extras/trill-1.jpg',
+        caption:
+          '01 — "LAYERS OF FLAVOUR" Pumpkin Orange campaign poster featuring an exploded croissant sandwich with melted cheese, prosciutto, walnuts, and blueberries, finished with the white-and-lime Trill script mark.',
+        crop: 'center 45%',
       },
       {
-        caption: '02 — Tactile binding detail and gallery daylight shadow geometry.',
-        crop: 'center 78%',
+        image: 'assets/images/extras/trill-2.jpg',
+        caption:
+          '02 — "BUILT FOR CRAVINGS" Lemon Lime poster pairing bold orange condensed typography with a close-up crispy bacon-and-chive pizza and the Trill script logo.',
+        crop: 'center 50%',
+      },
+      {
+        image: 'assets/images/extras/trill-3.jpg',
+        caption:
+          '03 — "IMPACT / PROPER PAMPERING" visual identity spread on Pumpkin Orange with diagonal lime accents and a bitten vanilla cupcake topped with pink frosting and rainbow sprinkles.',
+        crop: 'center center',
       },
     ],
   },
@@ -190,12 +210,23 @@ window.PORTFOLIO_PROJECTS = [
     },
     galleryNotes: [
       {
-        caption: '01 — Matte terracotta cylindrical canister with uncoated wraparound label.',
-        crop: 'center 30%',
+        image: 'assets/images/extras/purity-1.jpg',
+        caption:
+          '01 — Two-tone blue and off-white business cards floating against a muted teal backdrop, pairing bold condensed typography with the Purity script wordmark.',
+        crop: '50% 50%',
       },
       {
-        caption: '02 — Chiaroscuro lighting highlighting grain and metallic rim detail.',
-        crop: 'center 70%',
+        image: 'assets/images/extras/purity-2.png',
+        caption:
+          '02 — Teardrop packaging seal sticker in brand blue with the Purity Laundry wordmark encircled by "LAUNDERED BY" seal typography.',
+        fit: 'contain',
+        bg: '#F1EFE9',
+      },
+      {
+        image: 'assets/images/extras/purity-3.jpg',
+        caption:
+          '03 — Architectural storefront fascia signage displaying the off-white Purity wordmark across a dark slate header above a glazed entrance.',
+        crop: '50% 45%',
       },
     ],
   },
@@ -239,12 +270,23 @@ window.PORTFOLIO_PROJECTS = [
     },
     galleryNotes: [
       {
-        caption: '01 — Engraved anodized aluminum gallery plaque mounted flush to fluted limestone.',
-        crop: 'center 38%',
+        image: 'assets/images/extras/chowrep-1.jpg',
+        caption:
+          '01 — Tri-color crimson and gold social promo echoing the brand flag with stacked "CHOW REP" display type, "ORDER NOW, thank us later..." callout, and a bowl of spiced meat stew.',
+        crop: 'center center',
       },
       {
-        caption: '02 — Material dialogue between brushed bronze edge and natural daylight.',
-        crop: 'center 68%',
+        image: 'assets/images/extras/chowrep-2.jpg',
+        caption:
+          '02 — Campaign food poster pairing bold serif "When Chow dey, Hope still dey..." headline typography with wrapped swallow, vegetable soup, and the Chow Rep wordmark.',
+        crop: 'center center',
+      },
+      {
+        image: 'assets/images/extras/chowrep-3.jpg',
+        caption:
+          '03 — Crimson textured weekly proteins menu poster featuring vertical gold "PROTEINS" typography, Monday–Saturday pricing, roasted chicken photography, and the Chow Rep icon badge.',
+        fit: 'contain',
+        bg: '#5B0B11',
       },
     ],
   },
@@ -284,12 +326,23 @@ window.PORTFOLIO_PROJECTS = [
     },
     galleryNotes: [
       {
-        caption: '01 — Folded cotton exhibition poster and letterpress correspondence suite.',
-        crop: 'center 32%',
+        image: 'assets/images/extras/nonye-1.jpg',
+        caption:
+          '01 — Initial concept with "Modesta Chinonyelum Alo*MCA)" interlocked monogram and stacked serif wordmark set over a darkened candid gathering photograph.',
+        crop: 'center center',
       },
       {
-        caption: '02 — High-contrast serif impression under dappled morning light.',
-        crop: 'center 74%',
+        image: 'assets/images/extras/nonye-2.png',
+        caption:
+          '02 — Standalone black squircle badge featuring the white Ionic column capital and blackletter "n" banner mark with fountain-pen nib detail.',
+        fit: 'contain',
+        bg: '#F1EFE9',
+      },
+      {
+        image: 'assets/images/extras/nonye-3.jpg',
+        caption:
+          '03 — Desktop browser mockup of nonyealo.com displaying the "writer, speaker extraordinaire" hero layout, monochrome portrait backdrop, and oversized column emblem.',
+        crop: 'center center',
       },
     ],
   },
@@ -332,12 +385,23 @@ window.PORTFOLIO_PROJECTS = [
     },
     galleryNotes: [
       {
-        caption: '01 — Matte obsidian rigid box with precision silver foil logotype.',
-        crop: 'center 35%',
+        image: 'assets/images/extras/fasu-1.jpg',
+        caption:
+          '01 — Branded FASU basketball held by a player in a red jersey against a dark studio backdrop.',
+        crop: '60% 45%',
       },
       {
-        caption: '02 — Hardware dial and shadow geometry across cool architectural concrete.',
-        crop: 'center 72%',
+        image: 'assets/images/extras/fasu-2.jpg',
+        caption:
+          '02 — Goalkeeper in a white-and-red kit and gloves holding a FASU-branded football against a dark background.',
+        crop: '35% 50%',
+      },
+      {
+        image: 'assets/images/extras/fasu-3.jpg',
+        caption:
+          '03 — Runner on a riverside wooden boardwalk wearing a red FASU performance tee and blue shorts.',
+        crop: '50% 35%',
+        scale: 1.08,
       },
     ],
   },

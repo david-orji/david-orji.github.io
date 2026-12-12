@@ -42,7 +42,7 @@ function renderFooterMarkup(isOverlay = false) {
       <div class="site-footer__top">
         <div>
           <p class="site-footer__label">Direct Inquiries</p>
-          <a class="site-footer__contact-link" href="mailto:${PROFILE.email}">${PROFILE.email}</a>
+          <a class="site-footer__contact-link" href="mailto:${PROFILE.email}?subject=I%20looked%20at%20your%20Portfolio">${PROFILE.email}</a>
           <a class="site-footer__contact-link" href="tel:${PROFILE.phone.replace(/\s+/g, '')}">${PROFILE.phone}</a>
           <p class="site-footer__sub">${PROFILE.availability}</p>
         </div>
@@ -202,7 +202,7 @@ function renderProfile() {
           <div class="profile-body-row">
             <div>
               <p class="profile-body">${PROFILE.bioBody}</p>
-              <a class="pill-cta" href="mailto:${PROFILE.email}">
+              <a class="pill-cta" href="mailto:${PROFILE.email}?subject=I%20looked%20at%20your%20Portfolio">
                 <span>Let's Connect</span>
                 <span>↗</span>
               </a>
@@ -351,6 +351,40 @@ function buildCaseStudyMarkup(project) {
       ? 'var(--font-serif)'
       : 'var(--font-sans)';
 
+  const note1 = project.galleryNotes[0] || {};
+  const note2 = project.galleryNotes[1] || {};
+  const note3 = project.galleryNotes[2] || {};
+
+  const renderFigure = (note, fallbackAlt, extraFrameClass = '') => {
+    const src = note.image || project.image;
+    const isContain = note.fit === 'contain';
+    const frameClasses = [
+      'case-figure__frame',
+      extraFrameClass,
+      isContain ? 'case-figure__frame--contain' : '',
+    ]
+      .filter(Boolean)
+      .join(' ');
+    const frameStyle = note.bg ? ` style="background: ${note.bg};"` : '';
+    const imgStyles = [];
+    if (note.crop && !isContain) imgStyles.push(`object-position: ${note.crop}`);
+    if (note.scale && !isContain) imgStyles.push(`transform: scale(${note.scale})`);
+    const imgStyleAttr = imgStyles.length ? ` style="${imgStyles.join('; ')};"` : '';
+
+    return `
+      <figure class="case-figure">
+        <div class="${frameClasses}"${frameStyle}>
+          <img
+            class="case-figure__img"
+            src="${src}"
+            alt="${fallbackAlt}"${imgStyleAttr}
+          />
+        </div>
+        <figcaption class="case-figure__caption">${note.caption || ''}</figcaption>
+      </figure>
+    `;
+  };
+
   return `
     <div class="case-topbar">
       <button type="button" class="case-pill" id="caseCloseBtn">
@@ -436,29 +470,8 @@ function buildCaseStudyMarkup(project) {
 
         <section class="case-gallery">
           <div class="case-diptych">
-            <figure class="case-figure">
-              <div class="case-figure__frame">
-                <img
-                  class="case-figure__img"
-                  src="${project.image}"
-                  alt="${project.title} detail 1"
-                  style="object-position: ${project.galleryNotes[0].crop}; transform: scale(1.12);"
-                />
-              </div>
-              <figcaption class="case-figure__caption">${project.galleryNotes[0].caption}</figcaption>
-            </figure>
-
-            <figure class="case-figure">
-              <div class="case-figure__frame">
-                <img
-                  class="case-figure__img"
-                  src="${project.image}"
-                  alt="${project.title} detail 2"
-                  style="object-position: ${project.galleryNotes[1].crop}; transform: scale(1.25);"
-                />
-              </div>
-              <figcaption class="case-figure__caption">${project.galleryNotes[1].caption}</figcaption>
-            </figure>
+            ${renderFigure(note1, `${project.title} detail 1`)}
+            ${renderFigure(note2, `${project.title} detail 2`)}
           </div>
 
           ${
@@ -469,18 +482,16 @@ function buildCaseStudyMarkup(project) {
               : ''
           }
 
-          <figure class="case-figure">
-            <div class="case-figure__frame case-figure__frame--wide">
-              <img
-                class="case-figure__img"
-                src="${project.image}"
-                alt="${project.title} wide presentation"
-              />
-            </div>
-            <figcaption class="case-figure__caption">
-              03 — Full-bleed campaign application for ${project.client}.
-            </figcaption>
-          </figure>
+          ${renderFigure(
+            {
+              ...note3,
+              caption:
+                note3.caption ||
+                `03 — Full-bleed campaign application for ${project.client}.`,
+            },
+            `${project.title} wide presentation`,
+            'case-figure__frame--wide'
+          )}
         </section>
       </div>
 
